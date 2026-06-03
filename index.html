@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>recollect.html - Microsoft Internet Explorer</title>
+  <!-- Google Fonts for Retro Style -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=DungGeunMo&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <!-- CRT Scanline Effect Overlay -->
+  <div class="crt-overlay"></div>
+  <div class="crt-bezel"></div>
+
+  <!-- Windows 98 Desktop Workspace -->
+  <div id="desktop">
+    
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <div class="desktop-icon" id="icon-mycomputer">
+        <div class="icon-img my-computer"></div>
+        <div class="icon-label">내 컴퓨터</div>
+      </div>
+      <div class="desktop-icon" id="icon-recycle">
+        <div class="icon-img recycle-bin"></div>
+        <div class="icon-label">휴지통</div>
+      </div>
+      <div class="desktop-icon" id="icon-ie">
+        <div class="icon-img ie6"></div>
+        <div class="icon-label">Internet Explorer</div>
+      </div>
+      <div class="desktop-icon" id="icon-game">
+        <div class="icon-img recollect-file"></div>
+        <div class="icon-label">recollect.html</div>
+      </div>
+      <div class="desktop-icon active" id="icon-statement">
+        <div class="icon-img notepad-file"></div>
+        <div class="icon-label">artist_statement.txt</div>
+      </div>
+    </div>
+
+    <!-- Main Browser Window -->
+    <div class="window" id="browser-window">
+      <!-- Title Bar -->
+      <div class="title-bar">
+        <div class="title-bar-text">
+          <span class="ie-icon-small"></span>
+          recollect.html - Microsoft Internet Explorer
+        </div>
+        <div class="title-bar-controls">
+          <button aria-label="Minimize" class="win-btn minimize"></button>
+          <button aria-label="Maximize" class="win-btn maximize"></button>
+          <button aria-label="Close" class="win-btn close"></button>
+        </div>
+      </div>
+
+      <!-- Menu Bar -->
+      <div class="menu-bar">
+        <div class="menu-item">파일(F)</div>
+        <div class="menu-item">편집(E)</div>
+        <div class="menu-item">보기(V)</div>
+        <div class="menu-item">이동(G)</div>
+        <div class="menu-item">즐겨찾기(A)</div>
+        <div class="menu-item">도움말(H)</div>
+      </div>
+
+      <!-- Address Bar -->
+      <div class="address-bar">
+        <span class="address-label">주소(A)</span>
+        <div class="address-input-wrapper">
+          <span class="ie-page-icon"></span>
+          <input type="text" class="address-input" value="C:\Windows\Desktop\recollect.html" readonly>
+          <span class="address-go-btn">이동</span>
+        </div>
+      </div>
+
+      <!-- Window Workspace -->
+      <div class="window-body">
+        
+        <!-- Game Layout Container -->
+        <div class="game-container">
+          
+          <!-- LEFT SIDE: Broken Mini-Homepage (Cyworld style) -->
+          <div class="homepage-wrapper">
+            <div class="homepage-frame">
+              <div class="homepage-inner">
+                
+                <!-- Mini-Homepage Header -->
+                <div class="hp-header">
+                  <div class="hp-visit-count">
+                    TODAY <span class="text-red font-bold">404</span> | TOTAL <span class="font-bold">20041015</span>
+                  </div>
+                  <div class="hp-title">
+                    민지의 미니홈피 :. (기억의 조각들)
+                  </div>
+                  <div class="hp-bgm-text" id="header-bgm-text">
+                    ♬ BGM : 연결이 끊어짐
+                  </div>
+                </div>
+
+                <!-- Mini-Homepage Content Body -->
+                <div class="hp-body">
+                  <!-- Left Sidebar (Profile and Links) -->
+                  <div class="hp-sidebar">
+                    <!-- Profile Picture Slot (Drag Target) -->
+                    <div class="slot-container" id="slot-profile">
+                      <div class="slot-placeholder">#profile-pic</div>
+                      <!-- The drag item (will start floating somewhere else) -->
+                    </div>
+
+                    <!-- Profile Text -->
+                    <div class="hp-profile-desc window-sunken">
+                      <p class="desc-text text-gray">마음의 문을 닫아걸다... 복구되지 않은 프로필.</p>
+                      <div class="profile-name">정민지 (♀)</div>
+                    </div>
+
+                    <!-- mini room outline / info -->
+                    <div class="hp-friend-list">
+                      <select class="hp-friend-select">
+                        <option>일촌평 바로가기</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <!-- Right Main Content Area -->
+                  <div class="hp-main">
+                    <!-- Tab Menu -->
+                    <div class="hp-tabs">
+                      <div class="hp-tab active">홈</div>
+                      <div class="hp-tab">프로필</div>
+                      <div class="hp-tab">다이어리</div>
+                      <div class="hp-tab">사진첩</div>
+                      <div class="hp-tab">방명록</div>
+                    </div>
+
+                    <!-- Homepage Main Display -->
+                    <div class="hp-display-board window-sunken">
+                      
+                      <!-- Mini-Room Area (Where Avatar goes) -->
+                      <div class="miniroom-container">
+                        <div class="miniroom-bg"></div>
+                        <!-- Mini-Me Slot (Drag Target) -->
+                        <div class="slot-container" id="slot-minimi">
+                          <div class="slot-placeholder">#minimi</div>
+                        </div>
+                      </div>
+
+                      <!-- Feed / Content Widgets -->
+                      <div class="hp-widgets">
+                        
+                        <!-- Diary Widget (Drag Target) -->
+                        <div class="slot-container" id="slot-diary">
+                          <div class="slot-placeholder">#diary-widget</div>
+                        </div>
+
+                        <!-- Guestbook Widget (Drag Target) -->
+                        <div class="slot-container" id="slot-guestbook">
+                          <div class="slot-placeholder">#guestbook-widget</div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Tabs menu on the far right (Visual styling matching Cyworld) -->
+                  <div class="hp-right-tabs">
+                    <div class="hp-rtab active">Home</div>
+                    <div class="hp-rtab">Profile</div>
+                    <div class="hp-rtab">Diary</div>
+                    <div class="hp-rtab">Photo</div>
+                    <div class="hp-rtab">Guest</div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: Live Source Code Editor Mock -->
+          <div class="code-editor-panel window-sunken">
+            <div class="editor-header">
+              <span class="editor-title">Source Code Inspector - index.html</span>
+              <span class="editor-status" id="completion-rate">복구율: 0%</span>
+            </div>
+            <div class="editor-body">
+              <pre class="code-line-container"><code id="code-display">
+<span class="code-comment">&lt;!-- 2004-10-15 백업 데이터 --&gt;</span>
+<span class="code-tag">&lt;div</span> <span class="code-attr">class</span>=<span class="code-val">"cyworld-homepage"</span><span class="code-tag">&gt;</span>
+
+  <span class="code-comment">&lt;!-- [1] BGM 위젯 영역 --></span>
+  <span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"bgm-widget"</span> <span class="code-attr">style</span>=<span class="code-val">"<span class="code-editable" id="code-bgm">status: BROKEN;</span>"</span><span class="code-tag">&gt;&lt;/div&gt;</span>
+
+  <span class="code-comment">&lt;!-- [2] 프로필 사진 영역 --></span>
+  <span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"profile-pic"</span> <span class="code-attr">style</span>=<span class="code-val">"<span class="code-editable" id="code-profile">status: BROKEN;</span>"</span><span class="code-tag">&gt;&lt;/div&gt;</span>
+
+  <span class="code-comment">&lt;!-- [3] 미니미 아바타 영역 --></span>
+  <span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"minimi"</span> <span class="code-attr">style</span>=<span class="code-val">"<span class="code-editable" id="code-minimi">status: BROKEN;</span>"</span><span class="code-tag">&gt;&lt;/div&gt;</span>
+
+  <span class="code-comment">&lt;!-- [4] 다이어리 콘텐츠 영역 --></span>
+  <span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"diary-widget"</span> <span class="code-attr">style</span>=<span class="code-val">"<span class="code-editable" id="code-diary">status: BROKEN;</span>"</span><span class="code-tag">&gt;&lt;/div&gt;</span>
+
+  <span class="code-comment">&lt;!-- [5] 방명록 콘텐츠 영역 --></span>
+  <span class="code-tag">&lt;div</span> <span class="code-attr">id</span>=<span class="code-val">"guestbook-widget"</span> <span class="code-attr">style</span>=<span class="code-val">"<span class="code-editable" id="code-guestbook">status: BROKEN;</span>"</span><span class="code-tag">&gt;&lt;/div&gt;</span>
+
+<span class="code-tag">&lt;/div&gt;</span>
+              </code></pre>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Scattered / Broken Draggable Items (Positioned absolutely on the window body initially) -->
+        <div id="game-sandbox">
+          
+          <!-- BGM Widget (Draggable) -->
+          <div class="drag-item broken" id="drag-bgm" style="top: 280px; left: 680px;">
+            <div class="drag-handle">░░ BGM 플레이어 ░░</div>
+            <div class="bgm-player-ui">
+              <span class="play-btn">▶</span>
+              <span class="track-title">loading...</span>
+              <span class="time-elapsed">00:00</span>
+            </div>
+            <!-- BGM Slot (Target Destination) -->
+            <div class="slot-container" id="slot-bgm" style="display:none;"></div>
+          </div>
+
+          <!-- Profile Pic Widget (Draggable) -->
+          <div class="drag-item broken" id="drag-profile" style="top: 150px; left: 780px;">
+            <div class="drag-handle">░░ 프로필 사진 ░░</div>
+            <div class="profile-img-container">
+              <div class="profile-glitch-img"></div>
+            </div>
+          </div>
+
+          <!-- Minimi (Draggable) -->
+          <div class="drag-item broken" id="drag-minimi" style="top: 40px; left: 650px;">
+            <div class="minimi-character"></div>
+          </div>
+
+          <!-- Diary Widget (Draggable) -->
+          <div class="drag-item broken" id="drag-diary" style="top: 400px; left: 630px;">
+            <div class="drag-handle">░░ 다이어리 ░░</div>
+            <div class="diary-body-ui">
+              <div class="diary-date">2004.10.15 23:48</div>
+              <div class="diary-content" id="diary-text">뛝뛁쒫륅 뛟뙛쒏... 뛝뛝쒫륅 뛟뙛쒏 뛝뛝쒫륅 뛟뙛쒏. 뛝뛝쒫륅 뛟뙛쒏 뛝뛝쒫륅 뛟뙛쒏.</div>
+            </div>
+          </div>
+
+          <!-- Guestbook Widget (Draggable) -->
+          <div class="drag-item broken" id="drag-guestbook" style="top: 420px; left: 780px;">
+            <div class="drag-handle">░░ 방명록 ░░</div>
+            <div class="guestbook-body-ui">
+              <div class="guest-entry">
+                <span class="guest-name">일촌_재용:</span>
+                <span class="guest-msg">뛝뛁쒫륅 뛟뙛쒏 뛝뛝쒫륅 뛟뙛쒏...</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Windows 98 Status Bar -->
+      <div class="status-bar">
+        <p class="status-bar-field" id="status-main">시스템 상태: 유실된 데이터 검출됨</p>
+        <p class="status-bar-field">복구율: <span id="status-percentage">0%</span></p>
+        <p class="status-bar-field" style="flex-grow: 0; width: 120px;">ZONE: LOCAL INTERNET</p>
+      </div>
+    </div>
+
+    <!-- Notepad Window (Artist Statement Popup) -->
+    <div class="window" id="notepad-window" style="top: 8%; left: 24%; width: 560px; height: 440px; z-index: 100; display: flex;">
+      <!-- Title Bar -->
+      <div class="title-bar">
+        <div class="title-bar-text">
+          <span class="notepad-icon-small"></span>
+          artist_statement.txt - 메모장
+        </div>
+        <div class="title-bar-controls">
+          <button aria-label="Minimize" class="win-btn minimize" id="minimize-notepad"></button>
+          <button aria-label="Maximize" class="win-btn maximize"></button>
+          <button aria-label="Close" class="win-btn close" id="close-notepad"></button>
+        </div>
+      </div>
+
+      <!-- Menu Bar -->
+      <div class="menu-bar">
+        <div class="menu-item">파일(F)</div>
+        <div class="menu-item">편집(E)</div>
+        <div class="menu-item">서식(O)</div>
+        <div class="menu-item">도움말(H)</div>
+      </div>
+
+      <!-- Notepad Body -->
+      <div class="window-body" style="padding: 0; background-color: var(--win-white);">
+        <textarea class="notepad-textarea" readonly>[ artist_statement.txt - 메모장 ]
+
+■ 작품 개요 (What was made)
+- 'recollect.html'은 2004년 시점에 멈춰 있는 깨진 미니홈피의 레이아웃 요소를 드래그 앤 드롭으로 재배치하며 코드를 복구하는 브라우저 기반 퍼즐 게임이자 인터랙티브 미디어 아트입니다.
+
+■ 플레이 방법 (How to play)
+1. 바탕화면에 흩어진 '프로필 사진', 'BGM 플레이어', '미니미', '다이어리', '방명록' 위젯을 마우스나 터치로 드래그합니다.
+2. 미니홈피 내에 맞는 자리(Dashed Outline)로 가져가면 자석처럼 고정(Snap)됩니다.
+3. 요소를 복구할 때마다 우측 코드 창에 실시간으로 올바른 CSS/HTML 코드가 자동 작성됩니다.
+4. BGM 플레이어가 복구되면 음악이 연주되며, 다이어리와 방명록의 외계어가 옛 한글 일기로 복원됩니다.
+5. 복구율 100% 달성 후 방명록을 작성해 게임을 완결해 주세요.
+
+■ 창작 의도 및 예술적 서사 (Idea & Experience)
+- 싸이월드의 서비스 종료처럼 기술과 플랫폼의 변화로 인해 버려지는 개인들의 추억을 '디지털 유적'으로 간주하고, 이를 복원하는 '디지털 고고학적 행위'를 게임화했습니다.
+- 컴퓨터 명령을 내리는 무미건조한 '코드(DOM/CSS)'가 복원될 때, 비로소 인간적 소통과 감정(일기와 음악)이 흘러나오는 예술적 은유를 담았습니다. 이를 통해 디지털 유물의 덧없음(Ephemerality)과 기억의 가치를 묻습니다.
+
+■ 인공지능 협업 및 에이전트 활용 (AI & Agents)
+- AI 에이전트를 예술적 동반자이자 코딩 파트너로 삼아, 별도의 외부 드래그 라이브러리 없이 순수 HTML5/CSS3 및 PointerEvent API로 반응형 인터랙션을 긴밀히 최적화했습니다.
+- Web Audio API를 활용한 로파이 MIDI 멜로디 합성, 텍스트 글리치 디코더 등 복잡한 알고리즘을 AI와의 협업을 통해 경량화하여 단일 static 페이지 내에 구현했습니다.
+        </textarea>
+      </div>
+
+      <!-- Notepad Status Bar -->
+      <div class="status-bar" style="margin-top: 0;">
+        <p class="status-bar-field" style="flex-grow: 1;">라인 1, 열 1</p>
+        <p class="status-bar-field" style="flex-grow: 0; width: 100px;">한국어(Ko)</p>
+      </div>
+    </div>
+
+    <!-- Retro Windows 98 Taskbar -->
+    <div id="taskbar">
+      <button class="start-button">
+        <span class="win-logo"></span>
+        시작
+      </button>
+      <div class="taskbar-divider"></div>
+      <div class="active-tasks">
+        <div class="taskbar-item" id="taskbar-ie">
+          <span class="ie-icon-small"></span>
+          recollect.html
+        </div>
+        <div class="taskbar-item active" id="taskbar-notepad">
+          <span class="notepad-icon-small"></span>
+          artist_statement.txt
+        </div>
+      </div>
+      <div class="taskbar-divider"></div>
+      <div class="system-tray">
+        <span class="tray-icon bgm-volume" id="mute-toggle"></span>
+        <span class="tray-time" id="system-time">16:04</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INSTRUCTIONS & ARTIST STATEMENT AREA (Under the Desktop fold) -->
+  <main class="page-documentation">
+    <div class="doc-container">
+      
+      <!-- Instructions Section -->
+      <section class="section-card instructions-card">
+        <h2 class="doc-section-title">플레이 방법 (How to Play)</h2>
+        <ol class="instruction-list">
+          <li><strong>깨진 요소 조작</strong>: 바탕화면에 제각각 흩어져 있는 깨진 창(프로필 사진, BGM 플레이어, 다이어리, 방명록)과 움직이는 미니미를 <strong>마우스 드래그</strong>(혹은 모바일 <strong>터치 드래그</strong>)로 잡고 움직이세요.</li>
+          <li><strong>자석 스냅(Snap)</strong>: 웹페이지(미니홈피) 내의 알맞은 그림자 자리(`Placeholder`) 근처로 가져가면 자석처럼 자동으로 착 달라붙으며 복구됩니다.</li>
+          <li><strong>실시간 코드 작성</strong>: 요소를 제대로 배치할 때마다 우측의 <code>Source Code Inspector</code> 패널에 해당 요소의 HTML/CSS 코드가 실시간으로 수정 및 정렬됩니다.</li>
+          <li><strong>기억 복원</strong>: BGM 플레이어가 복원되면 로파이 MIDI 음악이 연주되며, 다이어리와 방명록이 맞춰지면 깨진 외계어 글자가 옛 한글 일기로 정상 해금됩니다.</li>
+          <li><strong>방명록 작성</strong>: 복구율 100%를 완성한 뒤, 방명록에 마지막 메시지를 남겨보세요.</li>
+        </ol>
+      </section>
+
+      <!-- Artist Statement Section -->
+      <section class="section-card statement-card" id="artist-statement">
+        <h1 class="doc-main-title">Artist Statement</h1>
+        <h2 class="doc-subtitle">디지털 고고학: 기억의 DOM을 복구하다</h2>
+        
+        <div class="statement-content">
+          <p>
+            우리가 머무는 디지털 공간은 유한합니다. 한때 하루에 수백 명씩 드나들며 감정과 관계를 공유하던 싸이월드, 마이스페이스, 개인 블로그들은 플랫폼의 몰락과 기술 표준의 변화라는 파도 속에서 소리 없이 사라졌습니다. 이제 그 흔적들은 깨진 이미지와 올바르지 않은 레이아웃의 파편(Broken DOM)이 되어 인터넷 우주의 심해에 방치되어 있습니다.
+          </p>
+          <p>
+            본 인터랙티브 프로젝트 <code>recollect.html</code>은 깨진 웹페이지 요소를 드래그하여 코드를 수정하는 행위를 통해, <strong>디지털 정보의 파편 속에서 잊힌 감정과 기억을 발굴해 나가는 고고학적 경험</strong>을 연출합니다. 
+          </p>
+          <p>
+            마우스 드래그를 통해 흩어진 프로필, 방명록, 미니미, 음악 플레이어를 제자리로 돌려놓는 과정은 단순히 코드를 교정하는 기술적 행위가 아닙니다. 그것은 풍화되고 뒤엉킨 과거의 언어를 번역하고, 단절되었던 한 인간의 기억 세계와 다시금 관계를 맺는 의식입니다. 코드(HTML/CSS)가 복구될 때 비로소 그 시대를 흐르던 로파이 사운드와 서툰 고백이 담긴 다이어리 글귀들이 그 모습을 드러냅니다.
+          </p>
+          <p>
+            기술은 인간의 가장 내밀한 감정을 담는 그릇이지만, 동시에 가장 쉽게 닳고 부식되는 재료입니다. 플레이어는 완성된 미니홈피의 방명록에 마지막 글을 남김으로써 과거와 현재를 잇는 마침표를 찍게 되며, 이 행위는 무한히 팽창하는 정보화 시대 속에서 우리가 망각해 가고 있는 <strong>디지털 유물의 덧없음(Digital Ephemerality)</strong>과 <strong>개인 기억의 복원성</strong>에 대한 질문을 던집니다.
+          </p>
+        </div>
+
+        <hr class="doc-divider">
+
+        <div class="credits-grid">
+          <div class="credit-item">
+            <strong>작품명</strong>
+            <span>recollect.html (2026)</span>
+          </div>
+          <div class="credit-item">
+            <strong>전시/과제</strong>
+            <span>예술공학개론 (Introduction to Art & Technology)</span>
+          </div>
+          <div class="credit-item">
+            <strong>제작/기술</strong>
+            <span>Vanilla Javascript, Web Audio Synth, CSS3, HTML5</span>
+          </div>
+          <div class="credit-item">
+            <strong>도구</strong>
+            <span>AI Agent & Vibe Coding</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="src/main.js" defer></script>
+</body>
+</html>
